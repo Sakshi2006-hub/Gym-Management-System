@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gym Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Gym Management</h1>
+    <nav>
+      <button data-view="dashboard">Dashboard</button>
+      <button data-view="members">Members</button>
+      <button data-view="plans">Plans</button>
+      <button data-view="memberships">Memberships</button>
+    </nav>
+  </header>
+  <main>
+    <p id="message" role="status"></p>
+    <h2 id="title"></h2>
+    <div class="bar-row"><button id="add" class="save"></button>
+    <input id="search" type="search" placeholder="Search" aria-label="Search"></div>
+    <div id="content"></div>
+  </main>
+  <dialog id="dialog"><h3 id="dialog-title"></h3><form id="form"></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
